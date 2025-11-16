@@ -1,3 +1,47 @@
-<h1 class="text-3xl font-bold underline bg-cx-base-300">
-  Hello world!
-</h1>
+<app-sidenav>
+  <div class="max-w-7xl mx-auto">
+    <h1 class="text-4xl font-bold text-gray-900 mb-6">Dashboard</h1>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Card 1 -->
+      <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow">
+        <h2 class="text-xl font-semibold text-gray-800 mb-2">Total de Projetos</h2>
+        <p class="text-3xl font-bold text-blue-600">24</p>
+        <p class="text-sm text-gray-500 mt-2">+12% desde o último mês</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow">
+        <h2 class="text-xl font-semibold text-gray-800 mb-2">Tarefas Concluídas</h2>
+        <p class="text-3xl font-bold text-green-600">156</p>
+        <p class="text-sm text-gray-500 mt-2">+8% desde o último mês</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow">
+        <h2 class="text-xl font-semibold text-gray-800 mb-2">Usuários Ativos</h2>
+        <p class="text-3xl font-bold text-purple-600">89</p>
+        <p class="text-sm text-gray-500 mt-2">+15% desde o último mês</p>
+      </div>
+    </div>
+
+    <!-- Seção de conteúdo adicional -->
+    <div class="mt-8 bg-white rounded-lg shadow-md p-6">
+      <h2 class="text-2xl font-semibold text-gray-800 mb-4">Atividades Recentes</h2>
+      <div class="space-y-4">
+        <div class="border-l-4 border-blue-500 pl-4 py-2">
+          <p class="font-medium text-gray-800">Novo projeto criado</p>
+          <p class="text-sm text-gray-500">Há 2 horas</p>
+        </div>
+        <div class="border-l-4 border-green-500 pl-4 py-2">
+          <p class="font-medium text-gray-800">Tarefa completada</p>
+          <p class="text-sm text-gray-500">Há 4 horas</p>
+        </div>
+        <div class="border-l-4 border-purple-500 pl-4 py-2">
+          <p class="font-medium text-gray-800">Novo usuário registrado</p>
+          <p class="text-sm text-gray-500">Há 6 horas</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</app-sidenav>
