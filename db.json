@@ -1,0 +1,207 @@
+{
+    "clientes": [
+        {
+            "id": 1,
+            "nome": "joão",
+            "sobrenome": "da silva",
+            "email": "joao.dasilva@example.com",
+            "senha": "senha123",
+            "saldo": 15000.75
+        },
+        {
+            "id": 2,
+            "nome": "maria",
+            "sobrenome": "oliveira",
+            "email": "maria.oliveira@example.com",
+            "senha": "senha456",
+            "saldo": 17000.50
+        },
+        {
+            "id": 3,
+            "nome": "jorge",
+            "sobrenome": "pereira",
+            "email": "jorge.pereira@example.com",
+            "senha": "senha789",
+            "saldo": 18000.00
+        }
+    ],
+    "perfil-risco": [
+        {
+            "clientId": 1,
+            "perfil": "conservador",
+            "descricao": "Engloba investimentos de baixo risco e menor rentabilidade.",
+            "pontuacao": 65
+        },
+        {
+            "clientId": 2,
+            "perfil": "moderado",
+            "descricao": "Combina investimentos de baixo e médio risco, buscando equilíbrio entre segurança e rentabilidade.",
+            "pontuacao": 75
+        },
+        {
+            "clientId": 3,
+            "perfil": "agressivo",
+            "descricao": "Foca em investimentos de médio a alto risco, visando maior rentabilidade a longo prazo.",
+            "pontuacao": 85
+        }
+    ],
+    "investimentos": [
+        {
+            "id": 1,
+            "tipo": "Tesouro Selic 2029",
+            "valor": 5000,
+            "rentabilidade": 0.10,
+            "data": "2025-01-15",
+            "clientId": 1
+        },
+        {
+            "id": 2,
+            "tipo": "CDB Pós-Fixado XYZ",
+            "valor": 3000,
+            "rentabilidade": 0.11,
+            "data": "2025-03-10",
+            "clientId": 1
+        },
+        {
+            "id": 3,
+            "tipo": "Fundo Multimercado Balanceado",
+            "valor": 7000,
+            "rentabilidade": 0.13,
+            "data": "2025-02-20",
+            "clientId": 2
+        },
+        {
+            "id": 4,
+            "tipo": "Ação de Empresa Blue Chip Estável",
+            "valor": 8000,
+            "rentabilidade": 0.15,
+            "data": "2025-04-05",
+            "clientId": 3
+        },
+        {
+            "id": 5,
+            "tipo": "Criptomoeda Fictícia Alpha",
+            "valor": 6000,
+            "rentabilidade": 0.35,
+            "data": "2025-05-12",
+            "clientId": 3
+        },
+        {
+            "id": 6,
+            "tipo": "Poupança Clássica",
+            "valor": 2000,
+            "rentabilidade": 0.0617,
+            "data": "2025-06-18",
+            "clientId": 3
+        }
+    ],
+
+    "produtos-recomendados": [
+        {
+            "id": 101,
+            "nome": "Tesouro Selic 2029",
+            "tipo": "Renda Fixa",
+            "rentabilidade": 0.10,
+            "risco": "baixo"
+        },
+        {
+            "id": 102,
+            "nome": "CDB Pós-Fixado XYZ",
+            "tipo": "Renda Fixa",
+            "rentabilidade": 0.11,
+            "risco": "baixo"
+        },
+        {
+            "id": 103,
+            "nome": "LCI Isenta de Imposto",
+            "tipo": "Renda Fixa",
+            "rentabilidade": 0.095,
+            "risco": "baixo"
+        },
+        {
+            "id": 104,
+            "nome": "Poupança Clássica",
+            "tipo": "Renda Fixa",
+            "rentabilidade": 0.0617,
+            "risco": "baixo"
+        },
+        {
+            "id": 105,
+            "nome": "Fundo Renda Fixa Simples",
+            "tipo": "Fundo",
+            "rentabilidade": 0.08,
+            "risco": "baixo"
+        },
+        {
+            "id": 201,
+            "nome": "Fundo Multimercado Balanceado",
+            "tipo": "Fundo",
+            "rentabilidade": 0.13,
+            "risco": "medio"
+        },
+        {
+            "id": 202,
+            "nome": "Debênture Incentivada Setor Elétrico",
+            "tipo": "Renda Fixa",
+            "rentabilidade": 0.14,
+            "risco": "medio"
+        },
+        {
+            "id": 203,
+            "nome": "Fundo de Índice (ETF) Ibovespa",
+            "tipo": "Ação/Fundo",
+            "rentabilidade": 0.16,
+            "risco": "medio"
+        },
+        {
+            "id": 204,
+            "nome": "COE (Certificado de Operações Estruturadas)",
+            "tipo": "Estruturado",
+            "rentabilidade": 0.11,
+            "risco": "medio"
+        },
+        {
+            "id": 205,
+            "nome": "Ação de Empresa Blue Chip Estável",
+            "tipo": "Ação",
+            "rentabilidade": 0.15,
+            "risco": "medio"
+        },
+        {
+            "id": 301,
+            "nome": "Fundo Agressivo XPTO",
+            "tipo": "Fundo",
+            "rentabilidade": 0.18,
+            "risco": "alto"
+        },
+        {
+            "id": 302,
+            "nome": "Ação de Small Cap de Tecnologia",
+            "tipo": "Ação",
+            "rentabilidade": 0.25,
+            "risco": "alto"
+        },
+        {
+            "id": 303,
+            "nome": "Fundo de Ações Setorial",
+            "tipo": "Fundo",
+            "rentabilidade": 0.20,
+            "risco": "alto"
+        },
+        {
+            "id": 304,
+            "nome": "Criptomoeda Fictícia Alpha",
+            "tipo": "Criptoativo",
+            "rentabilidade": 0.35,
+            "risco": "alto"
+        },
+        {
+            "id": 305,
+            "nome": "Opção de Venda (Especulativa)",
+            "tipo": "Derivativo",
+            "rentabilidade": 0.40,
+            "risco": "alto"
+        }
+    ]
+    
+}
