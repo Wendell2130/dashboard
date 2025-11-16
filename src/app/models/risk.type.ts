@@ -1,0 +1,1 @@
+export type RiskType = 'baixo' | 'medio' | 'alto' ;
