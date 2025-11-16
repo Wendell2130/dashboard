@@ -1,4 +1,27 @@
 {
+    "autenticacao": [
+        {
+            "id": 1,
+            "token": "tokenJwtDeJoaoDaSilva",
+            "email": "joao.dasilva@example.com",
+            "senha": "senha123"
+            
+        },
+        {
+            "id": 2,
+            "token": "tokenJwtDeMariaOliveira",
+            "email": "maria.oliveira@example.com",
+            "senha": "senha456"
+            
+        },
+        {
+            "id": 3,
+            "token": "tokenJwtDeJorgePereira",
+            "email": "jorge.pereira@example.com",
+            "senha": "senha789"
+           
+        }
+    ],
     "clientes": [
         {
             "id": 1,

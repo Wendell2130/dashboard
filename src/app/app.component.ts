@@ -1,6 +1,7 @@
 import { CommonModule } from '@angular/common';
-import { Component, HostListener, signal } from '@angular/core';
+import { Component, HostListener, inject, signal } from '@angular/core';
 import { RouterOutlet, RouterLinkWithHref } from '@angular/router';
+import { LoginService } from './services/login.service';
 
 
 @Component({
@@ -13,7 +14,8 @@ export class AppComponent {
   title = 'dashboard';
   // Signal para controlar abertura/fechamento da sidenav
   isOpen = signal(false);
-  
+  loginService = inject(LoginService);
+  isLogedIn = false;
   // Breakpoint lg do Tailwind (1024px)
   private readonly LG_BREAKPOINT = 1024;
 
@@ -22,6 +24,9 @@ export class AppComponent {
 
   ngOnInit(): void {
     // Verifica tamanho da tela ao iniciar
+     this.loginService.isLoggedIn$.subscribe(isLoggedIn => {
+       this.isLogedIn = isLoggedIn;
+     });
     this.checkScreenSize();
   }
 

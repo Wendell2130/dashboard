@@ -27,9 +27,16 @@
             <h2 class="text-2xl font-bold mb-8 ml-12">Caixa</h2>
 
             <nav class="space-y-2">
+              @if(isLogedIn){
                 <a routerLink="investiments" class="block px-4 py-3 rounded-lg hover:bg-cx-primary-200 transition-colors">
                    Meus Investimentos
                 </a>
+              }@else {
+                <a routerLink="login" class="block px-4 py-3 rounded-lg hover:bg-cx-primary-200 transition-colors">
+                   Login
+                </a>
+              }
+                
                 <a routerLink="products" class="block px-4 py-3 rounded-lg hover:bg-cx-primary-200 transition-colors">
                     Produtos
                 </a>
