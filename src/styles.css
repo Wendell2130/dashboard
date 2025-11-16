@@ -1,1 +1,21 @@
 /* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+
+@theme{
+    /* Cores da Marca */
+  --color-cx-base-100: #111; 
+  --color-cx-base-200: #555; 
+  --color-cx-base-300: #999; 
+
+  --color-cx-content-300: #eee; 
+  --color-cx-primary: #3b82f6; 
+  --color-cx-secondary: #10b981; 
+  --color-cx-accent: #f59e0b;    
+
+  /* Tipografia */
+  --font-display: "Helvetica Neue", Helvetica, Arial, sans-serif; /* font-display */
+  --font-body: "Inter", sans-serif; /* font-body */
+
+  /* Espaçamento personalizado (se necessário, estendendo o padrão) */
+  --spacing-100: 4rem; /* spacing-100 (equivalente a p-100, m-100, etc.) */
+}
