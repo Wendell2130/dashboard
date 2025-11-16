@@ -3,14 +3,21 @@
 
 @theme{
     /* Cores da Marca */
-  --color-cx-base-100: #111; 
-  --color-cx-base-200: #555; 
-  --color-cx-base-300: #999; 
+  --color-cx-base-100: #F9FBFB; 
+  --color-cx-base-200: #D0E0E3; 
+  --color-cx-base-300: #E6E6E6;
 
-  --color-cx-content-300: #eee; 
-  --color-cx-primary: #3b82f6; 
-  --color-cx-secondary: #10b981; 
-  --color-cx-accent: #f59e0b;    
+  --color-cx-primary-100: #1C7BAA; 
+  --color-cx-primary-200: #005CA9; 
+  --color-cx-primary-300: #112972; 
+
+--color-cx-secondary-100: #F7A600; 
+  --color-cx-secondary-100: #F07F00; 
+
+  --color-cx-content: #FFFFFF; 
+  
+  
+  --color-cx-accent: #4AB0AB;    
 
   /* Tipografia */
   --font-display: "Helvetica Neue", Helvetica, Arial, sans-serif; /* font-display */

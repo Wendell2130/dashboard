@@ -1,13 +1,55 @@
 import { CommonModule } from '@angular/common';
-import { Component } from '@angular/core';
-import { SidenavComponent } from './dashboard/components/sidenav/sidenav.component';
+import { Component, HostListener, signal } from '@angular/core';
+import { RouterOutlet } from '@angular/router';
+
 
 @Component({
   selector: 'app-root',
-  imports: [CommonModule, SidenavComponent],
+  imports: [CommonModule,RouterOutlet],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })
 export class AppComponent {
   title = 'dashboard';
+  // Signal para controlar abertura/fechamento da sidenav
+  isOpen = signal(false);
+  
+  // Breakpoint lg do Tailwind (1024px)
+  private readonly LG_BREAKPOINT = 1024;
+
+  // Computed signal para verificar se está em tela grande
+  isLargeScreen = signal(false);
+
+  ngOnInit(): void {
+    // Verifica tamanho da tela ao iniciar
+    this.checkScreenSize();
+  }
+
+  @HostListener('window:resize', ['$event'])
+  onResize(event: any): void {
+    this.checkScreenSize();
+  }
+
+  private checkScreenSize(): void {   //SSR-friendly.
+    if (typeof window !== 'undefined') {
+      const isLarge = window.innerWidth >= this.LG_BREAKPOINT;
+      this.isLargeScreen.set(isLarge);
+      
+      // Em telas grandes, abre automaticamente
+      if (isLarge) {
+        this.isOpen.set(true);
+      }
+    }
+  }
+
+  toggleSidenav(): void {
+    this.isOpen.update(value => !value);
+  }
+
+  closeSidenav(): void {
+    // Fecha apenas em telas pequenas/médias
+    if (!this.isLargeScreen()) {
+      this.isOpen.set(false);
+    }
+  }
 }
